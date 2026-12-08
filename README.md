@@ -2,7 +2,7 @@
 
 **✨ Desenvolvedora em Formação ✨**
 
-Meu nome é Jeanne Espindola Pereira, tenho 19 anos e sou natural de Recife, Pernambuco. Atualmente, curso Ciência da Computação na Universidade Católica de Pernambuco (UNICAP), onde estou no 3º período. Sou apaixonada por tecnologia e pelo aprendizado contínuo. Gosto de explorar novas áreas da computação, desenvolver projetos e buscar constantemente novos conhecimentos e perspectivas que contribuam para o meu crescimento pessoal e profissional. Este GitHub reúne meus estudos, projetos e experiências ao longo da minha jornada na área de tecnologia. Seja bem-vindo(a)! 🚀
+Meu nome é Jeanne Espindola Pereira, tenho 19 anos e sou natural de Recife, Pernambuco. Atualmente, curso Ciência da Computação na Universidade Católica de Pernambuco (UNICAP), onde estou no 4º período. Sou apaixonada por tecnologia e pelo aprendizado contínuo. Gosto de explorar novas áreas da computação, desenvolver projetos e buscar constantemente novos conhecimentos e perspectivas que contribuam para o meu crescimento pessoal e profissional. Este GitHub reúne meus estudos, projetos e experiências ao longo da minha jornada na área de tecnologia. Seja bem-vindo(a)! 🚀
 
 ---
 
